@@ -3,7 +3,6 @@ Section: x11
 Maintainer: Nikolas Nyby <nikolas@gnu.org>
 Build-Depends:
  debhelper-compat (= 13),
- cmake,
  libglib2.0-dev,
  meson (>= 0.59),
 Standards-Version: 4.7.4
@@ -17,3 +16,7 @@ Depends:
 Suggests:
  labwc,
 Description: Menu generator for labwc
+ labwc-menu-generator creates menus for the Labwc wayland compositor.
+ .
+ It is a simple tool which is independent of Labwc itself, and complies
+ to Freedesktop's Desktop Entry Specification.
