@@ -1,0 +1,7 @@
+Version: 5
+
+Source: https://github.com/labwc/labwc-menu-generator
+Matching-Pattern: refs/tags/@ANY_VERSION@
+Mode: git
+
+

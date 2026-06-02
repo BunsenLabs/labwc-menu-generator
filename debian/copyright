@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: labwc-menu-generator
+Source: https://github.com/labwc/labwc-menu-generator
+
+Files:     *
+Copyright: 2022-2025 Johann Malm
+License:   GPL-2
+
+Files:     debian/*
+Copyright: Copyright (c) 2026 Nikolas Nyby
+License:   GPL-2
+
