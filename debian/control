@@ -5,6 +5,7 @@ Build-Depends:
  debhelper-compat (= 13),
  cmake,
  libglib2.0-dev,
+ meson (>= 0.59),
 Standards-Version: 4.7.4
 Homepage: https://github.com/labwc/labwc-menu-generator
 
