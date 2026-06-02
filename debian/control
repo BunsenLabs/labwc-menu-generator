@@ -1,0 +1,18 @@
+Source: labwc-menu-generator
+Section: x11
+Maintainer: Nikolas Nyby <nikolas@gnu.org>
+Build-Depends:
+ debhelper-compat (= 13),
+ cmake,
+ libglib2.0-dev,
+Standards-Version: 4.7.4
+Homepage: https://github.com/labwc/labwc-menu-generator
+
+Package: labwc-menu-generator
+Architecture: any
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Suggests:
+ labwc,
+Description: Menu generator for labwc

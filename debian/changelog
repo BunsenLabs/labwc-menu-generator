@@ -1,0 +1,5 @@
+labwc-menu-generator (0.2.0) unstable; urgency=medium
+
+  * Initial release. (Closes: #1074295)
+
+ -- Nikolas Nyby <nikolas@gnu.org>  Mon, 01 Jun 2026 21:41:15 -0400
