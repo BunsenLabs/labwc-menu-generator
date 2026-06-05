@@ -5,6 +5,7 @@ Build-Depends:
  debhelper-compat (= 13),
  libglib2.0-dev,
  meson (>= 0.59),
+ scdoc,
 Standards-Version: 4.7.4
 Homepage: https://github.com/labwc/labwc-menu-generator
 Vcs-Git: https://salsa.debian.org/nikolas/labwc-menu-generator.git
