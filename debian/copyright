@@ -4,7 +4,7 @@ Upstream-Contact: Johan Malm <jgm323@gmail.com>
 Source: https://github.com/labwc/labwc-menu-generator
 
 Files:     *
-Copyright: 2022-2025 Johan Malm
+Copyright: 2020-2025 Johan Malm
 License:   GPL-2
 
 Files:     debian/*
