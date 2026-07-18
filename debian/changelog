@@ -1,4 +1,4 @@
-labwc-menu-generator (0.2.0-3) UNRELEASED; urgency=medium
+labwc-menu-generator (0.2.0-3) unstable; urgency=medium
 
   * debian/control: Update debhelper-compat to version 14.
 
