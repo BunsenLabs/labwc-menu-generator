@@ -2,7 +2,7 @@ Source: labwc-menu-generator
 Section: x11
 Maintainer: Nikolas Nyby <nikolas@gnu.org>
 Build-Depends:
- debhelper-compat (= 13),
+ debhelper-compat (= 14),
  libglib2.0-dev,
  meson (>= 0.59),
  scdoc,
